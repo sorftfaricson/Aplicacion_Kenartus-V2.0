@@ -1,0 +1,6 @@
+Nombre: eric
+Edad: 25
+Padecimiento: dolor de espalda
+Fecha: 10-03-2026
+Rutinas:
+

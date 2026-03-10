@@ -1,0 +1,6 @@
+Nombre: ñoño
+Edad: 55
+Padecimiento: brazo dañado
+Fecha: 10-03-2026
+Rutinas:
+
