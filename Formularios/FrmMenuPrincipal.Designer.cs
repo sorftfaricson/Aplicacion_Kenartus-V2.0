@@ -43,18 +43,28 @@
             this.CbxPuertos = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.pictureBox8 = new System.Windows.Forms.PictureBox();
             this.tabPage3 = new System.Windows.Forms.TabPage();
+            this.checkBox4 = new System.Windows.Forms.CheckBox();
+            this.checkBox3 = new System.Windows.Forms.CheckBox();
+            this.checkBox2 = new System.Windows.Forms.CheckBox();
             this.BtnDetenerRutinas = new System.Windows.Forms.Button();
             this.label14 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
             this.label11 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.button2 = new System.Windows.Forms.Button();
+            this.numericUpDown3 = new System.Windows.Forms.NumericUpDown();
+            this.numericUpDown2 = new System.Windows.Forms.NumericUpDown();
+            this.numericUpDown1 = new System.Windows.Forms.NumericUpDown();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
             this.BtnRutinaPieSentado = new System.Windows.Forms.Button();
             this.BtnRutinaCaminador = new System.Windows.Forms.Button();
             this.BtnRutinaBrazo = new System.Windows.Forms.Button();
-            this.label10 = new System.Windows.Forms.Label();
             this.BtnRutinaPierna = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
             this.BtnW = new System.Windows.Forms.Button();
             this.BtnXMinus = new System.Windows.Forms.Button();
             this.BtnZMinus = new System.Windows.Forms.Button();
@@ -62,14 +72,15 @@
             this.BtnYMinus = new System.Windows.Forms.Button();
             this.BtnYPlus = new System.Windows.Forms.Button();
             this.BtnXPlus = new System.Windows.Forms.Button();
-            this.numericUpDown3 = new System.Windows.Forms.NumericUpDown();
-            this.numericUpDown2 = new System.Windows.Forms.NumericUpDown();
-            this.numericUpDown1 = new System.Windows.Forms.NumericUpDown();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.PbxFondo = new System.Windows.Forms.PictureBox();
             this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.btnActualizar = new System.Windows.Forms.Button();
+            this.listaArchivos = new System.Windows.Forms.ListBox();
+            this.ComboBoxRutina = new System.Windows.Forms.ComboBox();
+            this.label18 = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
+            this.textBox2 = new System.Windows.Forms.TextBox();
             this.BtnImprimir = new System.Windows.Forms.Button();
             this.BtnMostrar = new System.Windows.Forms.Button();
             this.RbContenido = new System.Windows.Forms.RichTextBox();
@@ -83,33 +94,38 @@
             this.label6 = new System.Windows.Forms.Label();
             this.TxtNombre = new System.Windows.Forms.TextBox();
             this.pictureBox5 = new System.Windows.Forms.PictureBox();
+            this.PbxFondoDatos = new System.Windows.Forms.PictureBox();
             this.tabPage5 = new System.Windows.Forms.TabPage();
             this.BtnMusica = new System.Windows.Forms.Button();
             this.BtnVideos = new System.Windows.Forms.Button();
             this.pictureBox6 = new System.Windows.Forms.PictureBox();
+            this.PbxFondoMultimedia = new System.Windows.Forms.PictureBox();
             this.tabPage6 = new System.Windows.Forms.TabPage();
             this.checkBox1 = new System.Windows.Forms.CheckBox();
             this.pictureBox7 = new System.Windows.Forms.PictureBox();
-            this.checkBox2 = new System.Windows.Forms.CheckBox();
-            this.checkBox3 = new System.Windows.Forms.CheckBox();
-            this.checkBox4 = new System.Windows.Forms.CheckBox();
+            this.PbxFondoAjustesavanzados = new System.Windows.Forms.PictureBox();
             this.TabControl.SuspendLayout();
             this.tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.tabPage2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).BeginInit();
             this.tabPage3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondo)).BeginInit();
             this.tabPage4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondoDatos)).BeginInit();
             this.tabPage5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondoMultimedia)).BeginInit();
             this.tabPage6.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondoAjustesavanzados)).BeginInit();
             this.SuspendLayout();
             // 
             // TabControl
@@ -178,6 +194,7 @@
             // 
             // tabPage2
             // 
+            this.tabPage2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.tabPage2.Controls.Add(this.textBox1);
             this.tabPage2.Controls.Add(this.button1);
             this.tabPage2.Controls.Add(this.BtnDesconectar);
@@ -186,6 +203,7 @@
             this.tabPage2.Controls.Add(this.CbxPuertos);
             this.tabPage2.Controls.Add(this.label2);
             this.tabPage2.Controls.Add(this.pictureBox3);
+            this.tabPage2.Controls.Add(this.pictureBox8);
             this.tabPage2.Location = new System.Drawing.Point(4, 22);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
@@ -196,56 +214,64 @@
             // 
             // textBox1
             // 
-            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox1.BackColor = System.Drawing.SystemColors.MenuHighlight;
+            this.textBox1.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox1.ForeColor = System.Drawing.Color.White;
             this.textBox1.Location = new System.Drawing.Point(92, 131);
             this.textBox1.Multiline = true;
             this.textBox1.Name = "textBox1";
+            this.textBox1.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.textBox1.Size = new System.Drawing.Size(586, 133);
             this.textBox1.TabIndex = 9;
             this.textBox1.Text = resources.GetString("textBox1.Text");
             // 
             // button1
             // 
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.button1.Location = new System.Drawing.Point(92, 314);
+            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(101)))), ((int)(((byte)(192)))));
+            this.button1.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button1.Location = new System.Drawing.Point(626, 276);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(173, 32);
+            this.button1.Size = new System.Drawing.Size(82, 32);
             this.button1.TabIndex = 8;
             this.button1.Text = "Enviar";
-            this.button1.UseVisualStyleBackColor = true;
+            this.button1.UseVisualStyleBackColor = false;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // BtnDesconectar
             // 
-            this.BtnDesconectar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.BtnDesconectar.Location = new System.Drawing.Point(577, 276);
+            this.BtnDesconectar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(229)))), ((int)(((byte)(57)))), ((int)(((byte)(53)))));
+            this.BtnDesconectar.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnDesconectar.Location = new System.Drawing.Point(449, 276);
             this.BtnDesconectar.Name = "BtnDesconectar";
-            this.BtnDesconectar.Size = new System.Drawing.Size(173, 32);
+            this.BtnDesconectar.Size = new System.Drawing.Size(110, 32);
             this.BtnDesconectar.TabIndex = 7;
             this.BtnDesconectar.Text = "Desconectar";
-            this.BtnDesconectar.UseVisualStyleBackColor = true;
+            this.BtnDesconectar.UseVisualStyleBackColor = false;
             this.BtnDesconectar.Click += new System.EventHandler(this.BtnDesconectar_Click);
             // 
             // BtnConectar
             // 
-            this.BtnConectar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.BtnConectar.Location = new System.Drawing.Point(398, 276);
+            this.BtnConectar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(200)))), ((int)(((byte)(83)))));
+            this.BtnConectar.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BtnConectar.Location = new System.Drawing.Point(339, 276);
             this.BtnConectar.Name = "BtnConectar";
-            this.BtnConectar.Size = new System.Drawing.Size(173, 32);
+            this.BtnConectar.Size = new System.Drawing.Size(104, 32);
             this.BtnConectar.TabIndex = 6;
             this.BtnConectar.Text = "Conectar";
-            this.BtnConectar.UseVisualStyleBackColor = true;
+            this.BtnConectar.UseVisualStyleBackColor = false;
             this.BtnConectar.Click += new System.EventHandler(this.BtnConectar_Click);
             // 
             // BtnActPuertos
             // 
-            this.BtnActPuertos.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
+            this.BtnActPuertos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(145)))), ((int)(((byte)(234)))));
+            this.BtnActPuertos.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.BtnActPuertos.Location = new System.Drawing.Point(219, 276);
             this.BtnActPuertos.Name = "BtnActPuertos";
-            this.BtnActPuertos.Size = new System.Drawing.Size(173, 32);
+            this.BtnActPuertos.Size = new System.Drawing.Size(114, 32);
             this.BtnActPuertos.TabIndex = 5;
-            this.BtnActPuertos.Text = "Actualizar puertos";
-            this.BtnActPuertos.UseVisualStyleBackColor = true;
+            this.BtnActPuertos.Text = "Actualizar";
+            this.BtnActPuertos.UseVisualStyleBackColor = false;
             this.BtnActPuertos.Click += new System.EventHandler(this.BtnActPuertos_Click);
             // 
             // CbxPuertos
@@ -260,11 +286,11 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Segoe UI Semibold", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.Black;
-            this.label2.Location = new System.Drawing.Point(9, 279);
+            this.label2.Location = new System.Drawing.Point(11, 281);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(77, 24);
+            this.label2.Size = new System.Drawing.Size(75, 25);
             this.label2.TabIndex = 3;
             this.label2.Text = "Puerto:";
             this.label2.TextAlign = System.Drawing.ContentAlignment.TopCenter;
@@ -280,6 +306,18 @@
             this.pictureBox3.TabIndex = 0;
             this.pictureBox3.TabStop = false;
             // 
+            // pictureBox8
+            // 
+            this.pictureBox8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox8.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pictureBox8.Image = global::Kenartus.Properties.Resources.futuristaFondo;
+            this.pictureBox8.Location = new System.Drawing.Point(3, 3);
+            this.pictureBox8.Name = "pictureBox8";
+            this.pictureBox8.Size = new System.Drawing.Size(771, 428);
+            this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox8.TabIndex = 10;
+            this.pictureBox8.TabStop = false;
+            // 
             // tabPage3
             // 
             this.tabPage3.Controls.Add(this.checkBox4);
@@ -290,12 +328,18 @@
             this.tabPage3.Controls.Add(this.label13);
             this.tabPage3.Controls.Add(this.label12);
             this.tabPage3.Controls.Add(this.label11);
+            this.tabPage3.Controls.Add(this.label10);
+            this.tabPage3.Controls.Add(this.button2);
+            this.tabPage3.Controls.Add(this.numericUpDown3);
+            this.tabPage3.Controls.Add(this.numericUpDown2);
+            this.tabPage3.Controls.Add(this.numericUpDown1);
+            this.tabPage3.Controls.Add(this.label5);
+            this.tabPage3.Controls.Add(this.label4);
+            this.tabPage3.Controls.Add(this.label3);
             this.tabPage3.Controls.Add(this.BtnRutinaPieSentado);
             this.tabPage3.Controls.Add(this.BtnRutinaCaminador);
             this.tabPage3.Controls.Add(this.BtnRutinaBrazo);
-            this.tabPage3.Controls.Add(this.label10);
             this.tabPage3.Controls.Add(this.BtnRutinaPierna);
-            this.tabPage3.Controls.Add(this.button2);
             this.tabPage3.Controls.Add(this.BtnW);
             this.tabPage3.Controls.Add(this.BtnXMinus);
             this.tabPage3.Controls.Add(this.BtnZMinus);
@@ -303,13 +347,8 @@
             this.tabPage3.Controls.Add(this.BtnYMinus);
             this.tabPage3.Controls.Add(this.BtnYPlus);
             this.tabPage3.Controls.Add(this.BtnXPlus);
-            this.tabPage3.Controls.Add(this.numericUpDown3);
-            this.tabPage3.Controls.Add(this.numericUpDown2);
-            this.tabPage3.Controls.Add(this.numericUpDown1);
-            this.tabPage3.Controls.Add(this.label5);
-            this.tabPage3.Controls.Add(this.label4);
-            this.tabPage3.Controls.Add(this.label3);
             this.tabPage3.Controls.Add(this.pictureBox4);
+            this.tabPage3.Controls.Add(this.PbxFondo);
             this.tabPage3.Location = new System.Drawing.Point(4, 22);
             this.tabPage3.Name = "tabPage3";
             this.tabPage3.Size = new System.Drawing.Size(777, 434);
@@ -317,15 +356,52 @@
             this.tabPage3.Text = "Control";
             this.tabPage3.UseVisualStyleBackColor = true;
             // 
+            // checkBox4
+            // 
+            this.checkBox4.AutoSize = true;
+            this.checkBox4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checkBox4.Location = new System.Drawing.Point(204, 97);
+            this.checkBox4.Name = "checkBox4";
+            this.checkBox4.Size = new System.Drawing.Size(78, 17);
+            this.checkBox4.TabIndex = 30;
+            this.checkBox4.Text = "Seguro X";
+            this.checkBox4.UseVisualStyleBackColor = true;
+            this.checkBox4.CheckedChanged += new System.EventHandler(this.checkBox4_CheckedChanged);
+            // 
+            // checkBox3
+            // 
+            this.checkBox3.AutoSize = true;
+            this.checkBox3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checkBox3.Location = new System.Drawing.Point(204, 61);
+            this.checkBox3.Name = "checkBox3";
+            this.checkBox3.Size = new System.Drawing.Size(78, 17);
+            this.checkBox3.TabIndex = 29;
+            this.checkBox3.Text = "Seguro Y";
+            this.checkBox3.UseVisualStyleBackColor = true;
+            this.checkBox3.CheckedChanged += new System.EventHandler(this.checkBox3_CheckedChanged);
+            // 
+            // checkBox2
+            // 
+            this.checkBox2.AutoSize = true;
+            this.checkBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checkBox2.Location = new System.Drawing.Point(204, 28);
+            this.checkBox2.Name = "checkBox2";
+            this.checkBox2.Size = new System.Drawing.Size(78, 17);
+            this.checkBox2.TabIndex = 28;
+            this.checkBox2.Text = "Seguro Z";
+            this.checkBox2.UseVisualStyleBackColor = true;
+            this.checkBox2.CheckedChanged += new System.EventHandler(this.checkBox2_CheckedChanged);
+            // 
             // BtnDetenerRutinas
             // 
+            this.BtnDetenerRutinas.BackColor = System.Drawing.Color.Crimson;
             this.BtnDetenerRutinas.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.BtnDetenerRutinas.Location = new System.Drawing.Point(577, 270);
             this.BtnDetenerRutinas.Name = "BtnDetenerRutinas";
             this.BtnDetenerRutinas.Size = new System.Drawing.Size(126, 38);
             this.BtnDetenerRutinas.TabIndex = 27;
             this.BtnDetenerRutinas.Text = "Detener rutinas";
-            this.BtnDetenerRutinas.UseVisualStyleBackColor = true;
+            this.BtnDetenerRutinas.UseVisualStyleBackColor = false;
             this.BtnDetenerRutinas.Click += new System.EventHandler(this.BtnDetenerRutinas_Click);
             // 
             // label14
@@ -368,42 +444,6 @@
             this.label11.TabIndex = 23;
             this.label11.Text = "Pierna";
             // 
-            // BtnRutinaPieSentado
-            // 
-            this.BtnRutinaPieSentado.BackgroundImage = global::Kenartus.Properties.Resources.piernaSentado1;
-            this.BtnRutinaPieSentado.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnRutinaPieSentado.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnRutinaPieSentado.Location = new System.Drawing.Point(521, 204);
-            this.BtnRutinaPieSentado.Name = "BtnRutinaPieSentado";
-            this.BtnRutinaPieSentado.Size = new System.Drawing.Size(100, 50);
-            this.BtnRutinaPieSentado.TabIndex = 22;
-            this.BtnRutinaPieSentado.UseVisualStyleBackColor = true;
-            this.BtnRutinaPieSentado.Click += new System.EventHandler(this.BtnRutinaPieSentado_Click);
-            // 
-            // BtnRutinaCaminador
-            // 
-            this.BtnRutinaCaminador.BackgroundImage = global::Kenartus.Properties.Resources.caminador1;
-            this.BtnRutinaCaminador.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnRutinaCaminador.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnRutinaCaminador.Location = new System.Drawing.Point(521, 148);
-            this.BtnRutinaCaminador.Name = "BtnRutinaCaminador";
-            this.BtnRutinaCaminador.Size = new System.Drawing.Size(100, 50);
-            this.BtnRutinaCaminador.TabIndex = 21;
-            this.BtnRutinaCaminador.UseVisualStyleBackColor = true;
-            this.BtnRutinaCaminador.Click += new System.EventHandler(this.BtnRutinaCaminador_Click);
-            // 
-            // BtnRutinaBrazo
-            // 
-            this.BtnRutinaBrazo.BackgroundImage = global::Kenartus.Properties.Resources.brazo1;
-            this.BtnRutinaBrazo.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnRutinaBrazo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnRutinaBrazo.Location = new System.Drawing.Point(521, 92);
-            this.BtnRutinaBrazo.Name = "BtnRutinaBrazo";
-            this.BtnRutinaBrazo.Size = new System.Drawing.Size(100, 50);
-            this.BtnRutinaBrazo.TabIndex = 20;
-            this.BtnRutinaBrazo.UseVisualStyleBackColor = true;
-            this.BtnRutinaBrazo.Click += new System.EventHandler(this.BtnRutinaBrazo_Click);
-            // 
             // label10
             // 
             this.label10.AutoSize = true;
@@ -414,137 +454,22 @@
             this.label10.TabIndex = 19;
             this.label10.Text = "Rutinas:";
             // 
-            // BtnRutinaPierna
-            // 
-            this.BtnRutinaPierna.BackgroundImage = global::Kenartus.Properties.Resources.pierna1;
-            this.BtnRutinaPierna.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnRutinaPierna.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnRutinaPierna.Location = new System.Drawing.Point(521, 36);
-            this.BtnRutinaPierna.Name = "BtnRutinaPierna";
-            this.BtnRutinaPierna.Size = new System.Drawing.Size(100, 50);
-            this.BtnRutinaPierna.TabIndex = 18;
-            this.BtnRutinaPierna.UseVisualStyleBackColor = true;
-            this.BtnRutinaPierna.Click += new System.EventHandler(this.BtnRutinaPierna_Click);
-            // 
             // button2
             // 
+            this.button2.BackColor = System.Drawing.Color.Gold;
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
             this.button2.Location = new System.Drawing.Point(3, 123);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(206, 50);
             this.button2.TabIndex = 17;
             this.button2.Text = "Reestablecer velocidad";
-            this.button2.UseVisualStyleBackColor = true;
+            this.button2.UseVisualStyleBackColor = false;
             this.button2.Click += new System.EventHandler(this.button2_Click);
-            // 
-            // BtnW
-            // 
-            this.BtnW.BackgroundImage = global::Kenartus.Properties.Resources.cuadrado;
-            this.BtnW.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnW.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnW.Location = new System.Drawing.Point(589, 330);
-            this.BtnW.Name = "BtnW";
-            this.BtnW.Size = new System.Drawing.Size(100, 50);
-            this.BtnW.TabIndex = 16;
-            this.BtnW.Text = "W";
-            this.BtnW.UseVisualStyleBackColor = true;
-            // 
-            // BtnXMinus
-            // 
-            this.BtnXMinus.BackgroundImage = global::Kenartus.Properties.Resources.izq;
-            this.BtnXMinus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnXMinus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnXMinus.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.BtnXMinus.Location = new System.Drawing.Point(13, 330);
-            this.BtnXMinus.Name = "BtnXMinus";
-            this.BtnXMinus.Size = new System.Drawing.Size(100, 50);
-            this.BtnXMinus.TabIndex = 15;
-            this.BtnXMinus.Text = "X-";
-            this.BtnXMinus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnXMinus.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.BtnXMinus.UseVisualStyleBackColor = true;
-            this.BtnXMinus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnXMinus_MouseDown);
-            this.BtnXMinus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnXMinus_MouseUp);
-            // 
-            // BtnZMinus
-            // 
-            this.BtnZMinus.BackgroundImage = global::Kenartus.Properties.Resources.diagonalA;
-            this.BtnZMinus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnZMinus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnZMinus.Location = new System.Drawing.Point(386, 368);
-            this.BtnZMinus.Name = "BtnZMinus";
-            this.BtnZMinus.Size = new System.Drawing.Size(100, 50);
-            this.BtnZMinus.TabIndex = 14;
-            this.BtnZMinus.Text = "Z-";
-            this.BtnZMinus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnZMinus.UseVisualStyleBackColor = true;
-            this.BtnZMinus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnZMinus_MouseDown);
-            this.BtnZMinus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnZMinus_MouseUp);
-            // 
-            // BtnZPlus
-            // 
-            this.BtnZPlus.BackgroundImage = global::Kenartus.Properties.Resources.diagonalB;
-            this.BtnZPlus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnZPlus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnZPlus.Location = new System.Drawing.Point(386, 299);
-            this.BtnZPlus.Name = "BtnZPlus";
-            this.BtnZPlus.Size = new System.Drawing.Size(100, 50);
-            this.BtnZPlus.TabIndex = 13;
-            this.BtnZPlus.Text = "Z+";
-            this.BtnZPlus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnZPlus.UseVisualStyleBackColor = true;
-            this.BtnZPlus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnZPlus_MouseDown);
-            this.BtnZPlus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnZPlus_MouseUp);
-            // 
-            // BtnYMinus
-            // 
-            this.BtnYMinus.BackgroundImage = global::Kenartus.Properties.Resources.abajo;
-            this.BtnYMinus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnYMinus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnYMinus.Location = new System.Drawing.Point(129, 368);
-            this.BtnYMinus.Name = "BtnYMinus";
-            this.BtnYMinus.Size = new System.Drawing.Size(100, 50);
-            this.BtnYMinus.TabIndex = 12;
-            this.BtnYMinus.Text = "Y-";
-            this.BtnYMinus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnYMinus.UseVisualStyleBackColor = true;
-            this.BtnYMinus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnYMinus_MouseDown);
-            this.BtnYMinus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnYMinus_MouseUp);
-            // 
-            // BtnYPlus
-            // 
-            this.BtnYPlus.BackgroundImage = global::Kenartus.Properties.Resources.arriba;
-            this.BtnYPlus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnYPlus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnYPlus.Location = new System.Drawing.Point(129, 285);
-            this.BtnYPlus.Name = "BtnYPlus";
-            this.BtnYPlus.Size = new System.Drawing.Size(100, 50);
-            this.BtnYPlus.TabIndex = 11;
-            this.BtnYPlus.Text = "Y+";
-            this.BtnYPlus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnYPlus.UseVisualStyleBackColor = true;
-            this.BtnYPlus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnYPlus_MouseDown);
-            this.BtnYPlus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnYPlus_MouseUp);
-            // 
-            // BtnXPlus
-            // 
-            this.BtnXPlus.BackgroundImage = global::Kenartus.Properties.Resources.der;
-            this.BtnXPlus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.BtnXPlus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnXPlus.Location = new System.Drawing.Point(250, 330);
-            this.BtnXPlus.Name = "BtnXPlus";
-            this.BtnXPlus.Size = new System.Drawing.Size(100, 50);
-            this.BtnXPlus.TabIndex = 10;
-            this.BtnXPlus.Text = "X+";
-            this.BtnXPlus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.BtnXPlus.UseVisualStyleBackColor = true;
-            this.BtnXPlus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnXPlus_MouseDown);
-            this.BtnXPlus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnXPlus_MouseUp);
             // 
             // numericUpDown3
             // 
             this.numericUpDown3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.numericUpDown3.Location = new System.Drawing.Point(113, 91);
+            this.numericUpDown3.Location = new System.Drawing.Point(118, 91);
             this.numericUpDown3.Maximum = new decimal(new int[] {
             10,
             0,
@@ -568,7 +493,7 @@
             // numericUpDown2
             // 
             this.numericUpDown2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.numericUpDown2.Location = new System.Drawing.Point(113, 57);
+            this.numericUpDown2.Location = new System.Drawing.Point(118, 57);
             this.numericUpDown2.Maximum = new decimal(new int[] {
             10,
             0,
@@ -592,7 +517,7 @@
             // numericUpDown1
             // 
             this.numericUpDown1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.numericUpDown1.Location = new System.Drawing.Point(112, 23);
+            this.numericUpDown1.Location = new System.Drawing.Point(117, 23);
             this.numericUpDown1.Maximum = new decimal(new int[] {
             10,
             0,
@@ -616,32 +541,192 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.label5.Location = new System.Drawing.Point(9, 57);
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
+            this.label5.Location = new System.Drawing.Point(3, 57);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(98, 20);
+            this.label5.Size = new System.Drawing.Size(110, 20);
             this.label5.TabIndex = 4;
             this.label5.Text = "Velocidad Y:";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.label4.Location = new System.Drawing.Point(9, 93);
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
+            this.label4.Location = new System.Drawing.Point(3, 93);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(98, 20);
+            this.label4.Size = new System.Drawing.Size(110, 20);
             this.label4.TabIndex = 3;
             this.label4.Text = "Velocidad X:";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.label3.Location = new System.Drawing.Point(9, 25);
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
+            this.label3.Location = new System.Drawing.Point(3, 25);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(97, 20);
+            this.label3.Size = new System.Drawing.Size(109, 20);
             this.label3.TabIndex = 2;
             this.label3.Text = "Velocidad Z:";
+            // 
+            // BtnRutinaPieSentado
+            // 
+            this.BtnRutinaPieSentado.BackColor = System.Drawing.Color.BlueViolet;
+            this.BtnRutinaPieSentado.BackgroundImage = global::Kenartus.Properties.Resources.piernaSentado1;
+            this.BtnRutinaPieSentado.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnRutinaPieSentado.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnRutinaPieSentado.Location = new System.Drawing.Point(521, 204);
+            this.BtnRutinaPieSentado.Name = "BtnRutinaPieSentado";
+            this.BtnRutinaPieSentado.Size = new System.Drawing.Size(100, 50);
+            this.BtnRutinaPieSentado.TabIndex = 22;
+            this.BtnRutinaPieSentado.UseVisualStyleBackColor = false;
+            this.BtnRutinaPieSentado.Click += new System.EventHandler(this.BtnRutinaPieSentado_Click);
+            // 
+            // BtnRutinaCaminador
+            // 
+            this.BtnRutinaCaminador.BackColor = System.Drawing.Color.RoyalBlue;
+            this.BtnRutinaCaminador.BackgroundImage = global::Kenartus.Properties.Resources.caminador1;
+            this.BtnRutinaCaminador.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnRutinaCaminador.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnRutinaCaminador.Location = new System.Drawing.Point(521, 148);
+            this.BtnRutinaCaminador.Name = "BtnRutinaCaminador";
+            this.BtnRutinaCaminador.Size = new System.Drawing.Size(100, 50);
+            this.BtnRutinaCaminador.TabIndex = 21;
+            this.BtnRutinaCaminador.UseVisualStyleBackColor = false;
+            this.BtnRutinaCaminador.Click += new System.EventHandler(this.BtnRutinaCaminador_Click);
+            // 
+            // BtnRutinaBrazo
+            // 
+            this.BtnRutinaBrazo.BackColor = System.Drawing.Color.Aquamarine;
+            this.BtnRutinaBrazo.BackgroundImage = global::Kenartus.Properties.Resources.brazo1;
+            this.BtnRutinaBrazo.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnRutinaBrazo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnRutinaBrazo.Location = new System.Drawing.Point(521, 92);
+            this.BtnRutinaBrazo.Name = "BtnRutinaBrazo";
+            this.BtnRutinaBrazo.Size = new System.Drawing.Size(100, 50);
+            this.BtnRutinaBrazo.TabIndex = 20;
+            this.BtnRutinaBrazo.UseVisualStyleBackColor = false;
+            this.BtnRutinaBrazo.Click += new System.EventHandler(this.BtnRutinaBrazo_Click);
+            // 
+            // BtnRutinaPierna
+            // 
+            this.BtnRutinaPierna.BackColor = System.Drawing.Color.Chartreuse;
+            this.BtnRutinaPierna.BackgroundImage = global::Kenartus.Properties.Resources.pierna1;
+            this.BtnRutinaPierna.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnRutinaPierna.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnRutinaPierna.Location = new System.Drawing.Point(521, 36);
+            this.BtnRutinaPierna.Name = "BtnRutinaPierna";
+            this.BtnRutinaPierna.Size = new System.Drawing.Size(100, 50);
+            this.BtnRutinaPierna.TabIndex = 18;
+            this.BtnRutinaPierna.UseVisualStyleBackColor = false;
+            this.BtnRutinaPierna.Click += new System.EventHandler(this.BtnRutinaPierna_Click);
+            // 
+            // BtnW
+            // 
+            this.BtnW.BackColor = System.Drawing.Color.Red;
+            this.BtnW.BackgroundImage = global::Kenartus.Properties.Resources.cuadrado;
+            this.BtnW.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnW.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnW.Location = new System.Drawing.Point(589, 330);
+            this.BtnW.Name = "BtnW";
+            this.BtnW.Size = new System.Drawing.Size(100, 50);
+            this.BtnW.TabIndex = 16;
+            this.BtnW.Text = "W";
+            this.BtnW.UseVisualStyleBackColor = false;
+            // 
+            // BtnXMinus
+            // 
+            this.BtnXMinus.BackColor = System.Drawing.Color.Green;
+            this.BtnXMinus.BackgroundImage = global::Kenartus.Properties.Resources.izq;
+            this.BtnXMinus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnXMinus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnXMinus.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.BtnXMinus.Location = new System.Drawing.Point(13, 330);
+            this.BtnXMinus.Name = "BtnXMinus";
+            this.BtnXMinus.Size = new System.Drawing.Size(100, 50);
+            this.BtnXMinus.TabIndex = 15;
+            this.BtnXMinus.Text = "X-";
+            this.BtnXMinus.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.BtnXMinus.UseVisualStyleBackColor = false;
+            this.BtnXMinus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnXMinus_MouseDown);
+            this.BtnXMinus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnXMinus_MouseUp);
+            // 
+            // BtnZMinus
+            // 
+            this.BtnZMinus.BackColor = System.Drawing.Color.Snow;
+            this.BtnZMinus.BackgroundImage = global::Kenartus.Properties.Resources.diagonalA;
+            this.BtnZMinus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnZMinus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnZMinus.Location = new System.Drawing.Point(386, 368);
+            this.BtnZMinus.Name = "BtnZMinus";
+            this.BtnZMinus.Size = new System.Drawing.Size(100, 50);
+            this.BtnZMinus.TabIndex = 14;
+            this.BtnZMinus.Text = "Z-";
+            this.BtnZMinus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.BtnZMinus.UseVisualStyleBackColor = false;
+            this.BtnZMinus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnZMinus_MouseDown);
+            this.BtnZMinus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnZMinus_MouseUp);
+            // 
+            // BtnZPlus
+            // 
+            this.BtnZPlus.BackColor = System.Drawing.Color.Snow;
+            this.BtnZPlus.BackgroundImage = global::Kenartus.Properties.Resources.diagonalB;
+            this.BtnZPlus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnZPlus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnZPlus.Location = new System.Drawing.Point(386, 299);
+            this.BtnZPlus.Name = "BtnZPlus";
+            this.BtnZPlus.Size = new System.Drawing.Size(100, 50);
+            this.BtnZPlus.TabIndex = 13;
+            this.BtnZPlus.Text = "Z+";
+            this.BtnZPlus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.BtnZPlus.UseVisualStyleBackColor = false;
+            this.BtnZPlus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnZPlus_MouseDown);
+            this.BtnZPlus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnZPlus_MouseUp);
+            // 
+            // BtnYMinus
+            // 
+            this.BtnYMinus.BackColor = System.Drawing.Color.MediumBlue;
+            this.BtnYMinus.BackgroundImage = global::Kenartus.Properties.Resources.abajo;
+            this.BtnYMinus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnYMinus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnYMinus.Location = new System.Drawing.Point(129, 368);
+            this.BtnYMinus.Name = "BtnYMinus";
+            this.BtnYMinus.Size = new System.Drawing.Size(100, 50);
+            this.BtnYMinus.TabIndex = 12;
+            this.BtnYMinus.Text = "Y-";
+            this.BtnYMinus.UseVisualStyleBackColor = false;
+            this.BtnYMinus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnYMinus_MouseDown);
+            this.BtnYMinus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnYMinus_MouseUp);
+            // 
+            // BtnYPlus
+            // 
+            this.BtnYPlus.BackColor = System.Drawing.Color.MediumBlue;
+            this.BtnYPlus.BackgroundImage = global::Kenartus.Properties.Resources.arriba;
+            this.BtnYPlus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnYPlus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnYPlus.Location = new System.Drawing.Point(129, 285);
+            this.BtnYPlus.Name = "BtnYPlus";
+            this.BtnYPlus.Size = new System.Drawing.Size(100, 50);
+            this.BtnYPlus.TabIndex = 11;
+            this.BtnYPlus.Text = "Y+";
+            this.BtnYPlus.UseVisualStyleBackColor = false;
+            this.BtnYPlus.Click += new System.EventHandler(this.BtnYPlus_Click);
+            this.BtnYPlus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnYPlus_MouseDown);
+            this.BtnYPlus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnYPlus_MouseUp);
+            // 
+            // BtnXPlus
+            // 
+            this.BtnXPlus.BackColor = System.Drawing.Color.Green;
+            this.BtnXPlus.BackgroundImage = global::Kenartus.Properties.Resources.der;
+            this.BtnXPlus.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.BtnXPlus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.BtnXPlus.Location = new System.Drawing.Point(250, 330);
+            this.BtnXPlus.Name = "BtnXPlus";
+            this.BtnXPlus.Size = new System.Drawing.Size(100, 50);
+            this.BtnXPlus.TabIndex = 10;
+            this.BtnXPlus.Text = "X+";
+            this.BtnXPlus.UseVisualStyleBackColor = false;
+            this.BtnXPlus.MouseDown += new System.Windows.Forms.MouseEventHandler(this.BtnXPlus_MouseDown);
+            this.BtnXPlus.MouseUp += new System.Windows.Forms.MouseEventHandler(this.BtnXPlus_MouseUp);
             // 
             // pictureBox4
             // 
@@ -653,8 +738,26 @@
             this.pictureBox4.TabIndex = 1;
             this.pictureBox4.TabStop = false;
             // 
+            // PbxFondo
+            // 
+            this.PbxFondo.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.PbxFondo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PbxFondo.Image = global::Kenartus.Properties.Resources.naranjaFondo;
+            this.PbxFondo.Location = new System.Drawing.Point(0, 0);
+            this.PbxFondo.Name = "PbxFondo";
+            this.PbxFondo.Size = new System.Drawing.Size(777, 434);
+            this.PbxFondo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.PbxFondo.TabIndex = 31;
+            this.PbxFondo.TabStop = false;
+            // 
             // tabPage4
             // 
+            this.tabPage4.Controls.Add(this.btnActualizar);
+            this.tabPage4.Controls.Add(this.listaArchivos);
+            this.tabPage4.Controls.Add(this.ComboBoxRutina);
+            this.tabPage4.Controls.Add(this.label18);
+            this.tabPage4.Controls.Add(this.label17);
+            this.tabPage4.Controls.Add(this.textBox2);
             this.tabPage4.Controls.Add(this.BtnImprimir);
             this.tabPage4.Controls.Add(this.BtnMostrar);
             this.tabPage4.Controls.Add(this.RbContenido);
@@ -668,6 +771,7 @@
             this.tabPage4.Controls.Add(this.label6);
             this.tabPage4.Controls.Add(this.TxtNombre);
             this.tabPage4.Controls.Add(this.pictureBox5);
+            this.tabPage4.Controls.Add(this.PbxFondoDatos);
             this.tabPage4.Location = new System.Drawing.Point(4, 22);
             this.tabPage4.Name = "tabPage4";
             this.tabPage4.Size = new System.Drawing.Size(777, 434);
@@ -675,118 +779,185 @@
             this.tabPage4.Text = "Datos";
             this.tabPage4.UseVisualStyleBackColor = true;
             // 
+            // btnActualizar
+            // 
+            this.btnActualizar.BackColor = System.Drawing.Color.Gold;
+            this.btnActualizar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.btnActualizar.Location = new System.Drawing.Point(605, 245);
+            this.btnActualizar.Name = "btnActualizar";
+            this.btnActualizar.Size = new System.Drawing.Size(140, 42);
+            this.btnActualizar.TabIndex = 20;
+            this.btnActualizar.Text = "Actualizar";
+            this.btnActualizar.UseVisualStyleBackColor = false;
+            this.btnActualizar.Click += new System.EventHandler(this.btnActualizar_Click);
+            // 
+            // listaArchivos
+            // 
+            this.listaArchivos.FormattingEnabled = true;
+            this.listaArchivos.Location = new System.Drawing.Point(263, 144);
+            this.listaArchivos.Name = "listaArchivos";
+            this.listaArchivos.Size = new System.Drawing.Size(478, 95);
+            this.listaArchivos.TabIndex = 19;
+            this.listaArchivos.SelectedIndexChanged += new System.EventHandler(this.listaArchivos_SelectedIndexChanged);
+            // 
+            // ComboBoxRutina
+            // 
+            this.ComboBoxRutina.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ComboBoxRutina.FormattingEnabled = true;
+            this.ComboBoxRutina.Items.AddRange(new object[] {
+            "Brazos",
+            "Piernas",
+            "Marcha",
+            "Rodillas"});
+            this.ComboBoxRutina.Location = new System.Drawing.Point(125, 233);
+            this.ComboBoxRutina.Name = "ComboBoxRutina";
+            this.ComboBoxRutina.Size = new System.Drawing.Size(121, 32);
+            this.ComboBoxRutina.TabIndex = 18;
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.label18.Location = new System.Drawing.Point(3, 242);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(68, 17);
+            this.label18.TabIndex = 17;
+            this.label18.Text = "Rutinas:";
+            // 
+            // label17
+            // 
+            this.label17.AutoSize = true;
+            this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
+            this.label17.Location = new System.Drawing.Point(469, 101);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(80, 24);
+            this.label17.TabIndex = 16;
+            this.label17.Text = "Buscar:";
+            // 
+            // textBox2
+            // 
+            this.textBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox2.Location = new System.Drawing.Point(555, 99);
+            this.textBox2.Name = "textBox2";
+            this.textBox2.Size = new System.Drawing.Size(186, 29);
+            this.textBox2.TabIndex = 15;
+            this.textBox2.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
+            // 
             // BtnImprimir
             // 
+            this.BtnImprimir.BackColor = System.Drawing.Color.Green;
             this.BtnImprimir.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnImprimir.Location = new System.Drawing.Point(553, 358);
+            this.BtnImprimir.Location = new System.Drawing.Point(605, 382);
             this.BtnImprimir.Name = "BtnImprimir";
             this.BtnImprimir.Size = new System.Drawing.Size(136, 42);
             this.BtnImprimir.TabIndex = 14;
             this.BtnImprimir.Text = "Imprimir";
-            this.BtnImprimir.UseVisualStyleBackColor = true;
+            this.BtnImprimir.UseVisualStyleBackColor = false;
             this.BtnImprimir.Click += new System.EventHandler(this.BtnImprimir_Click);
             // 
             // BtnMostrar
             // 
+            this.BtnMostrar.BackColor = System.Drawing.Color.Green;
             this.BtnMostrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnMostrar.Location = new System.Drawing.Point(553, 83);
+            this.BtnMostrar.Location = new System.Drawing.Point(454, 382);
             this.BtnMostrar.Name = "BtnMostrar";
-            this.BtnMostrar.Size = new System.Drawing.Size(136, 42);
+            this.BtnMostrar.Size = new System.Drawing.Size(140, 42);
             this.BtnMostrar.TabIndex = 13;
             this.BtnMostrar.Text = "Mostar";
-            this.BtnMostrar.UseVisualStyleBackColor = true;
+            this.BtnMostrar.UseVisualStyleBackColor = false;
             this.BtnMostrar.Click += new System.EventHandler(this.BtnMostrar_Click);
             // 
             // RbContenido
             // 
-            this.RbContenido.Location = new System.Drawing.Point(504, 135);
+            this.RbContenido.Location = new System.Drawing.Point(263, 303);
             this.RbContenido.Name = "RbContenido";
-            this.RbContenido.Size = new System.Drawing.Size(239, 194);
+            this.RbContenido.Size = new System.Drawing.Size(478, 73);
             this.RbContenido.TabIndex = 12;
             this.RbContenido.Text = "";
             // 
             // dateTimePicker1
             // 
             this.dateTimePicker1.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.dateTimePicker1.Location = new System.Drawing.Point(144, 276);
+            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
+            this.dateTimePicker1.Location = new System.Drawing.Point(125, 21);
             this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(100, 29);
+            this.dateTimePicker1.Size = new System.Drawing.Size(119, 23);
             this.dateTimePicker1.TabIndex = 11;
             // 
             // BtnGuardarInfo
             // 
+            this.BtnGuardarInfo.BackColor = System.Drawing.Color.DodgerBlue;
             this.BtnGuardarInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
-            this.BtnGuardarInfo.Location = new System.Drawing.Point(313, 342);
+            this.BtnGuardarInfo.Location = new System.Drawing.Point(125, 292);
             this.BtnGuardarInfo.Name = "BtnGuardarInfo";
-            this.BtnGuardarInfo.Size = new System.Drawing.Size(136, 42);
+            this.BtnGuardarInfo.Size = new System.Drawing.Size(119, 37);
             this.BtnGuardarInfo.TabIndex = 10;
             this.BtnGuardarInfo.Text = "Guardar";
-            this.BtnGuardarInfo.UseVisualStyleBackColor = true;
+            this.BtnGuardarInfo.UseVisualStyleBackColor = false;
             this.BtnGuardarInfo.Click += new System.EventHandler(this.BtnGuardarInfo_Click);
             // 
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
-            this.label9.Location = new System.Drawing.Point(18, 265);
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.label9.Location = new System.Drawing.Point(3, 10);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(89, 40);
+            this.label9.Size = new System.Drawing.Size(80, 34);
             this.label9.TabIndex = 9;
             this.label9.Text = "Fecha de \r\nconsulta:";
             // 
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
-            this.label8.Location = new System.Drawing.Point(18, 227);
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.label8.Location = new System.Drawing.Point(3, 191);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(122, 20);
+            this.label8.Size = new System.Drawing.Size(110, 17);
             this.label8.TabIndex = 7;
             this.label8.Text = "Padecimiento:";
             // 
             // TxtPadecimiento
             // 
             this.TxtPadecimiento.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.TxtPadecimiento.Location = new System.Drawing.Point(144, 227);
+            this.TxtPadecimiento.Location = new System.Drawing.Point(125, 191);
             this.TxtPadecimiento.Name = "TxtPadecimiento";
-            this.TxtPadecimiento.Size = new System.Drawing.Size(100, 29);
+            this.TxtPadecimiento.Size = new System.Drawing.Size(119, 29);
             this.TxtPadecimiento.TabIndex = 6;
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
-            this.label7.Location = new System.Drawing.Point(18, 192);
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.label7.Location = new System.Drawing.Point(3, 153);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(56, 20);
+            this.label7.Size = new System.Drawing.Size(50, 17);
             this.label7.TabIndex = 5;
             this.label7.Text = "Edad:";
             // 
             // TxtEdad
             // 
             this.TxtEdad.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.TxtEdad.Location = new System.Drawing.Point(144, 192);
+            this.TxtEdad.Location = new System.Drawing.Point(125, 144);
             this.TxtEdad.Name = "TxtEdad";
-            this.TxtEdad.Size = new System.Drawing.Size(100, 29);
+            this.TxtEdad.Size = new System.Drawing.Size(119, 29);
             this.TxtEdad.TabIndex = 4;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold);
-            this.label6.Location = new System.Drawing.Point(18, 144);
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
+            this.label6.Location = new System.Drawing.Point(3, 105);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(105, 40);
+            this.label6.Size = new System.Drawing.Size(96, 34);
             this.label6.TabIndex = 3;
             this.label6.Text = "Nombre del \r\npaciente:";
             // 
             // TxtNombre
             // 
             this.TxtNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
-            this.TxtNombre.Location = new System.Drawing.Point(144, 144);
+            this.TxtNombre.Location = new System.Drawing.Point(125, 105);
             this.TxtNombre.Name = "TxtNombre";
-            this.TxtNombre.Size = new System.Drawing.Size(100, 29);
+            this.TxtNombre.Size = new System.Drawing.Size(119, 29);
             this.TxtNombre.TabIndex = 2;
             this.TxtNombre.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
@@ -800,11 +971,24 @@
             this.pictureBox5.TabIndex = 1;
             this.pictureBox5.TabStop = false;
             // 
+            // PbxFondoDatos
+            // 
+            this.PbxFondoDatos.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.PbxFondoDatos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PbxFondoDatos.Image = global::Kenartus.Properties.Resources.verdeFondo;
+            this.PbxFondoDatos.Location = new System.Drawing.Point(0, 0);
+            this.PbxFondoDatos.Name = "PbxFondoDatos";
+            this.PbxFondoDatos.Size = new System.Drawing.Size(777, 434);
+            this.PbxFondoDatos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.PbxFondoDatos.TabIndex = 21;
+            this.PbxFondoDatos.TabStop = false;
+            // 
             // tabPage5
             // 
             this.tabPage5.Controls.Add(this.BtnMusica);
             this.tabPage5.Controls.Add(this.BtnVideos);
             this.tabPage5.Controls.Add(this.pictureBox6);
+            this.tabPage5.Controls.Add(this.PbxFondoMultimedia);
             this.tabPage5.Location = new System.Drawing.Point(4, 22);
             this.tabPage5.Name = "tabPage5";
             this.tabPage5.Size = new System.Drawing.Size(777, 434);
@@ -814,24 +998,26 @@
             // 
             // BtnMusica
             // 
+            this.BtnMusica.BackColor = System.Drawing.Color.Coral;
             this.BtnMusica.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
             this.BtnMusica.Location = new System.Drawing.Point(21, 253);
             this.BtnMusica.Name = "BtnMusica";
             this.BtnMusica.Size = new System.Drawing.Size(136, 42);
             this.BtnMusica.TabIndex = 12;
             this.BtnMusica.Text = "Musica";
-            this.BtnMusica.UseVisualStyleBackColor = true;
+            this.BtnMusica.UseVisualStyleBackColor = false;
             this.BtnMusica.Click += new System.EventHandler(this.BtnMusica_Click);
             // 
             // BtnVideos
             // 
+            this.BtnVideos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
             this.BtnVideos.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold);
             this.BtnVideos.Location = new System.Drawing.Point(21, 161);
             this.BtnVideos.Name = "BtnVideos";
             this.BtnVideos.Size = new System.Drawing.Size(136, 42);
             this.BtnVideos.TabIndex = 11;
             this.BtnVideos.Text = "Videos";
-            this.BtnVideos.UseVisualStyleBackColor = true;
+            this.BtnVideos.UseVisualStyleBackColor = false;
             this.BtnVideos.Click += new System.EventHandler(this.BtnVideos_Click);
             // 
             // pictureBox6
@@ -844,22 +1030,34 @@
             this.pictureBox6.TabIndex = 1;
             this.pictureBox6.TabStop = false;
             // 
+            // PbxFondoMultimedia
+            // 
+            this.PbxFondoMultimedia.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PbxFondoMultimedia.Image = global::Kenartus.Properties.Resources.amarillaFondo;
+            this.PbxFondoMultimedia.Location = new System.Drawing.Point(0, 0);
+            this.PbxFondoMultimedia.Name = "PbxFondoMultimedia";
+            this.PbxFondoMultimedia.Size = new System.Drawing.Size(777, 434);
+            this.PbxFondoMultimedia.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.PbxFondoMultimedia.TabIndex = 13;
+            this.PbxFondoMultimedia.TabStop = false;
+            // 
             // tabPage6
             // 
             this.tabPage6.Controls.Add(this.checkBox1);
             this.tabPage6.Controls.Add(this.pictureBox7);
+            this.tabPage6.Controls.Add(this.PbxFondoAjustesavanzados);
             this.tabPage6.Location = new System.Drawing.Point(4, 22);
             this.tabPage6.Name = "tabPage6";
             this.tabPage6.Size = new System.Drawing.Size(777, 434);
             this.tabPage6.TabIndex = 5;
-            this.tabPage6.Text = "Ajustes";
+            this.tabPage6.Text = "Ajustes avanzados";
             this.tabPage6.UseVisualStyleBackColor = true;
             // 
             // checkBox1
             // 
             this.checkBox1.AutoSize = true;
             this.checkBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox1.Location = new System.Drawing.Point(9, 149);
+            this.checkBox1.Location = new System.Drawing.Point(307, 131);
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(156, 28);
             this.checkBox1.TabIndex = 11;
@@ -877,38 +1075,16 @@
             this.pictureBox7.TabIndex = 1;
             this.pictureBox7.TabStop = false;
             // 
-            // checkBox2
+            // PbxFondoAjustesavanzados
             // 
-            this.checkBox2.AutoSize = true;
-            this.checkBox2.Location = new System.Drawing.Point(204, 28);
-            this.checkBox2.Name = "checkBox2";
-            this.checkBox2.Size = new System.Drawing.Size(70, 17);
-            this.checkBox2.TabIndex = 28;
-            this.checkBox2.Text = "Seguro Z";
-            this.checkBox2.UseVisualStyleBackColor = true;
-            this.checkBox2.CheckedChanged += new System.EventHandler(this.checkBox2_CheckedChanged);
-            // 
-            // checkBox3
-            // 
-            this.checkBox3.AutoSize = true;
-            this.checkBox3.Location = new System.Drawing.Point(204, 61);
-            this.checkBox3.Name = "checkBox3";
-            this.checkBox3.Size = new System.Drawing.Size(70, 17);
-            this.checkBox3.TabIndex = 29;
-            this.checkBox3.Text = "Seguro Y";
-            this.checkBox3.UseVisualStyleBackColor = true;
-            this.checkBox3.CheckedChanged += new System.EventHandler(this.checkBox3_CheckedChanged);
-            // 
-            // checkBox4
-            // 
-            this.checkBox4.AutoSize = true;
-            this.checkBox4.Location = new System.Drawing.Point(204, 97);
-            this.checkBox4.Name = "checkBox4";
-            this.checkBox4.Size = new System.Drawing.Size(70, 17);
-            this.checkBox4.TabIndex = 30;
-            this.checkBox4.Text = "Seguro X";
-            this.checkBox4.UseVisualStyleBackColor = true;
-            this.checkBox4.CheckedChanged += new System.EventHandler(this.checkBox4_CheckedChanged);
+            this.PbxFondoAjustesavanzados.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PbxFondoAjustesavanzados.Image = global::Kenartus.Properties.Resources.negroFondo;
+            this.PbxFondoAjustesavanzados.Location = new System.Drawing.Point(0, 0);
+            this.PbxFondoAjustesavanzados.Name = "PbxFondoAjustesavanzados";
+            this.PbxFondoAjustesavanzados.Size = new System.Drawing.Size(777, 434);
+            this.PbxFondoAjustesavanzados.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.PbxFondoAjustesavanzados.TabIndex = 12;
+            this.PbxFondoAjustesavanzados.TabStop = false;
             // 
             // FrmMenuPrincipal
             // 
@@ -934,20 +1110,25 @@
             this.tabPage2.ResumeLayout(false);
             this.tabPage2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).EndInit();
             this.tabPage3.ResumeLayout(false);
             this.tabPage3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondo)).EndInit();
             this.tabPage4.ResumeLayout(false);
             this.tabPage4.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondoDatos)).EndInit();
             this.tabPage5.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondoMultimedia)).EndInit();
             this.tabPage6.ResumeLayout(false);
             this.tabPage6.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.PbxFondoAjustesavanzados)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -956,11 +1137,9 @@
 
         private System.Windows.Forms.TabControl TabControl;
         private System.Windows.Forms.TabPage tabPage1;
-        private System.Windows.Forms.TabPage tabPage2;
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.PictureBox pictureBox3;
         private System.Windows.Forms.TabPage tabPage3;
         private System.Windows.Forms.TabPage tabPage4;
         private System.Windows.Forms.TabPage tabPage5;
@@ -969,12 +1148,6 @@
         private System.Windows.Forms.PictureBox pictureBox5;
         private System.Windows.Forms.PictureBox pictureBox6;
         private System.Windows.Forms.PictureBox pictureBox7;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button BtnDesconectar;
-        private System.Windows.Forms.Button BtnConectar;
-        private System.Windows.Forms.Button BtnActPuertos;
-        private System.Windows.Forms.ComboBox CbxPuertos;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
@@ -1013,10 +1186,29 @@
         private System.Windows.Forms.Label label13;
         private System.Windows.Forms.Label label12;
         private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Button BtnDetenerRutinas;
         private System.Windows.Forms.CheckBox checkBox2;
         private System.Windows.Forms.CheckBox checkBox4;
         private System.Windows.Forms.CheckBox checkBox3;
+        private System.Windows.Forms.Label label17;
+        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.Label label18;
+        private System.Windows.Forms.ComboBox ComboBoxRutina;
+        private System.Windows.Forms.ListBox listaArchivos;
+        private System.Windows.Forms.Button btnActualizar;
+        private System.Windows.Forms.TabPage tabPage2;
+        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button BtnDesconectar;
+        private System.Windows.Forms.Button BtnConectar;
+        private System.Windows.Forms.Button BtnActPuertos;
+        private System.Windows.Forms.ComboBox CbxPuertos;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.PictureBox pictureBox8;
+        private System.Windows.Forms.PictureBox PbxFondo;
+        private System.Windows.Forms.PictureBox PbxFondoDatos;
+        private System.Windows.Forms.PictureBox PbxFondoMultimedia;
+        private System.Windows.Forms.PictureBox PbxFondoAjustesavanzados;
     }
 }
